@@ -1,0 +1,10 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.Cavendish02/nass-mcp",
+  "description": "Arabic text tools with published benchmarks: normalization, MSA/Egyptian/Gulf dialect detection, Arabic BM25 folder search, Hijri dates, numbers to words.",
+  "repository": { "url": "https://github.com/Cavendish02/nass-mcp", "source": "github" },
+  "version": "0.1.0",
+  "packages": [
+    { "registryType": "pypi", "identifier": "nass-mcp", "version": "0.1.0", "transport": { "type": "stdio" } }
+  ]
+}

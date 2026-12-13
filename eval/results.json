@@ -1,0 +1,70 @@
+{
+  "dialect_dev": {
+    "n": 6783,
+    "counts": {
+      "msa": 6237,
+      "egyptian": 283,
+      "gulf": 263
+    },
+    "rules": {
+      "msa": 0.973,
+      "egyptian": 0.697,
+      "gulf": 0.389,
+      "macro_f1": 0.686,
+      "accuracy": 0.946
+    },
+    "majority_baseline": {
+      "msa": 0.958,
+      "egyptian": 0.0,
+      "gulf": 0.0,
+      "macro_f1": 0.319,
+      "accuracy": 0.92
+    }
+  },
+  "dialect_hidden": {
+    "n": 7298,
+    "counts": {
+      "msa": 6735,
+      "egyptian": 290,
+      "gulf": 273
+    },
+    "rules": {
+      "msa": 0.974,
+      "egyptian": 0.67,
+      "gulf": 0.419,
+      "macro_f1": 0.688,
+      "accuracy": 0.947
+    },
+    "majority_baseline": {
+      "msa": 0.96,
+      "egyptian": 0.0,
+      "gulf": 0.0,
+      "macro_f1": 0.32,
+      "accuracy": 0.923
+    }
+  },
+  "retrieval_arcd": {
+    "n_questions": 702,
+    "n_paragraphs": 234,
+    "raw tokens": {
+      "recall@5": 0.843,
+      "mrr@10": 0.703
+    },
+    "+ normalize": {
+      "recall@5": 0.899,
+      "mrr@10": 0.77
+    },
+    "+ stopwords": {
+      "recall@5": 0.897,
+      "mrr@10": 0.769
+    },
+    "+ prefix stripping (shipped)": {
+      "recall@5": 0.917,
+      "mrr@10": 0.793
+    }
+  },
+  "buckwalter_round_trip": {
+    "n_words": 69351,
+    "round_trip_exact": 1.0
+  }
+}

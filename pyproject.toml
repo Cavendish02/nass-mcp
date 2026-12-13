@@ -1,0 +1,46 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "nass-mcp"
+version = "0.1.0"
+description = "MCP server with measured Arabic text tools: normalization, dialect detection, BM25 folder search, Hijri dates, numbers to words"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [{ name = "Mohammed Abdullah" }]
+keywords = ["mcp", "model-context-protocol", "arabic", "nlp", "arabic-nlp", "dialect", "hijri", "bm25"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "Natural Language :: Arabic",
+  "Topic :: Text Processing :: Linguistic",
+]
+dependencies = ["mcp>=2.0,<3", "hijridate>=2.5"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.6", "pyarrow>=15"]
+
+[project.scripts]
+nass-mcp = "nass_mcp.server:main"
+
+[project.urls]
+Repository = "https://github.com/Cavendish02/nass-mcp"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/nass_mcp"]
+
+[tool.ruff]
+line-length = 110
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP"]
+
+[tool.ruff.lint.per-file-ignores]
+"src/nass_mcp/dialect.py" = ["E501"]
+
+[tool.hatch.build.targets.sdist]
+exclude = ["PLAN.md", ".cache", "docs/demo"]
