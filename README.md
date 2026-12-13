@@ -1,7 +1,7 @@
 # nass-mcp: Arabic text tools for any MCP client, with measured accuracy
 
 [![ci](https://github.com/Cavendish02/nass-mcp/actions/workflows/ci.yml/badge.svg)](https://github.com/Cavendish02/nass-mcp/actions/workflows/ci.yml)
-![python](https://img.shields.io/badge/python-3.10%2B-blue) ![license](https://img.shields.io/badge/license-MIT-green)
+![python](https://img.shields.io/badge/python-3.10%2B-blue) [![pypi](https://img.shields.io/pypi/v/nass-mcp)](https://pypi.org/project/nass-mcp/) ![license](https://img.shields.io/badge/license-MIT-green)
 
 `nass` (نص) gives Claude Desktop, Cursor or any MCP client 10 Arabic text tools: normalization, diacritics removal, MSA/Egyptian/Gulf dialect detection, transliteration, Arabic-aware BM25 search over a local folder, Hijri↔Gregorian dates, numbers to words (with SAR/EGP/AED/KWD/USD) and text stats. It is pure Python, downloads no model and needs no API key. **Every tool that can be measured on public data has its number below, and CI recomputes it on each push.**
 
@@ -89,7 +89,7 @@ bench/  downloads the public parquet files, writes eval/results.{md,json}
 uvx nass-mcp
 ```
 
-Until the PyPI release, the same works straight from GitHub: `uvx --from git+https://github.com/Cavendish02/nass-mcp nass-mcp`.
+Listed on [PyPI](https://pypi.org/project/nass-mcp/) and the [official MCP registry](https://registry.modelcontextprotocol.io/v0/servers?search=nass-mcp) as `io.github.Cavendish02/nass-mcp`.
 
 Claude Desktop (`claude_desktop_config.json`) or Cursor (`.cursor/mcp.json`):
 
